@@ -1,0 +1,5 @@
+fayl = open("ismlar.txt", "r", encoding="utf-8")
+matn = fayl.read()
+fayl.close()
+sozlar = matn.split()
+print("So'zlar soni:", len(sozlar))

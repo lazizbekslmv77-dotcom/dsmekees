@@ -1,0 +1,7 @@
+fayl = open("soz.txt", "w", encoding="utf-8")
+fayl.write("Salom Dunyo!")
+fayl.close()
+fayl = open("salom.txt", "r", encoding="utf-8")
+matn = fayl.read()
+fayl.close()
+print(matn)
